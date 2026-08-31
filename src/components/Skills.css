@@ -1,0 +1,33 @@
+.skills-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  margin-top: 2rem;
+}
+
+.category-title {
+  text-transform: capitalize;
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+  border-bottom: var(--border-thick);
+  display: inline-block;
+  padding-bottom: 0.2rem;
+}
+
+.skills-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.skill-pill {
+  padding: 0.75rem 1.5rem;
+  background-color: var(--card-bg);
+  border: var(--border-thick);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-sm);
+  font-weight: 700;
+  font-size: 1.1rem;
+  cursor: default;
+  transition: all 0.2s ease;
+}

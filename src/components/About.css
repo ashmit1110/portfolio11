@@ -1,0 +1,35 @@
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.edu-card {
+  background-color: var(--primary);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.edu-card:nth-child(even) {
+  background-color: var(--accent);
+}
+
+.edu-degree {
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.edu-location {
+  font-weight: 500;
+  opacity: 0.9;
+}
+
+.edu-duration {
+  margin-top: auto;
+  background-color: var(--text-color);
+  color: var(--bg-color);
+  border-color: var(--text-color);
+}
